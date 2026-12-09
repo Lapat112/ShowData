@@ -307,6 +307,39 @@ async def get_product():
             conn.close()
 
 
+@app.get("/Dashbord/Profit")
+async def get_profit():
+    conn = None
+    cursor = None
+    try:
+        conn = mysql_pool.get_connection()
+        cursor = conn.cursor(dictionary=True)
+        cursor.execute("""
+            SELECT *
+            FROM selltrace;
+        """)
+        rows = cursor.fetchall()
+        return rows
+    except Exception as error:
+        print(error)
+        raise HTTPException(status_code=500, detail="เกิดข้อผิดพลาด")
+    finally:
+        if cursor:
+            cursor.close()
+        if conn:
+            conn.close()
+
+
+
+
+
+
+
+
+
+
+
+
 # ==============================
 # WarehouseManager END
 # ==============================
