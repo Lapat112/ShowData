@@ -4,7 +4,8 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 ### ShowData Service Diagram
 
-<img width="1263" height="780" alt="ShowData Service Diagram" src="https://github.com/user-attachments/assets/0c88fae7-81be-4e18-97db-0e36d02b368f" />
+<img width="1261" height="739" alt="image" src="https://github.com/user-attachments/assets/0d974b43-79c6-4372-abac-d7e5a577bcb2" />
+
 
 ### Main Responsibilities
 
@@ -26,5 +27,6 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 ### Next Version
 
-<img width="1336" height="778" alt="image" src="https://github.com/user-attachments/assets/054c39ca-557d-423e-a7e5-201238be63f5" />
+<img width="1360" height="617" alt="image" src="https://github.com/user-attachments/assets/8567a0ed-a87c-432c-87b3-63b7663d1939" />
+
 
