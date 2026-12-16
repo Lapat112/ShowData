@@ -6,7 +6,6 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 <img width="1261" height="739" alt="image" src="https://github.com/user-attachments/assets/0d974b43-79c6-4372-abac-d7e5a577bcb2" />
 
-
 ### Main Responsibilities
 
 - Handle GET requests to retrieve application data.
@@ -27,21 +26,9 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 ## Installation / Setup
 
-### Prerequisites
+### Install Dependencies
 
-Make sure the following tools and services are installed:
-
-- Python 3.10+
-- PostgreSQL
-- MySQL
-
-### 1. Clone Repository
+Install the required Python libraries:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd ShowData
-### Next Version
-
-<img width="1360" height="617" alt="image" src="https://github.com/user-attachments/assets/8567a0ed-a87c-432c-87b3-63b7663d1939" />
-
-
+pip install uvicorn mysql-connector-python python-dotenv fastapi "psycopg[binary,pool]"
