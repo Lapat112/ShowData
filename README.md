@@ -25,6 +25,21 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 3. **Process Data:** Process the retrieved data before returning the response.
 4. **Return Response:** Send the processed data back to the API Gateway for delivery to the client.
 
+## Installation / Setup
+
+### Prerequisites
+
+Make sure the following tools and services are installed:
+
+- Python 3.10+
+- PostgreSQL
+- MySQL
+
+### 1. Clone Repository
+
+```bash
+git clone <YOUR_REPOSITORY_URL>
+cd ShowData
 ### Next Version
 
 <img width="1360" height="617" alt="image" src="https://github.com/user-attachments/assets/8567a0ed-a87c-432c-87b3-63b7663d1939" />
