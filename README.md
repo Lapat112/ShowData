@@ -6,6 +6,7 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 <img width="1261" height="739" alt="image" src="https://github.com/user-attachments/assets/0d974b43-79c6-4372-abac-d7e5a577bcb2" />
 
+
 ### Main Responsibilities
 
 - Handle GET requests to retrieve application data.
@@ -15,7 +16,7 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 ### Data Flow
 
-`Client → Load Balancer → API Gateway → ShowData → Database`
+Client → Load Balancer → API Gateway → ShowData → Database
 
 ### Workflow
 
@@ -24,11 +25,25 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 3. **Process Data:** Process the retrieved data before returning the response.
 4. **Return Response:** Send the processed data back to the API Gateway for delivery to the client.
 
-## Installation / Setup
+### Next Version
 
+<img width="1360" height="617" alt="image" src="https://github.com/user-attachments/assets/8567a0ed-a87c-432c-87b3-63b7663d1939" />
+
+
+
+
+## Installation / Setup
 ### Install Dependencies
 
 Install the required Python libraries:
 
 ```bash
+install
+
 pip install uvicorn mysql-connector-python python-dotenv fastapi "psycopg[binary,pool]"
+
+
+Run Service
+
+py RountingShowData.py
+
