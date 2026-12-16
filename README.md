@@ -30,6 +30,9 @@ Client → Load Balancer → API Gateway → ShowData → Database
 <img width="1360" height="617" alt="image" src="https://github.com/user-attachments/assets/8567a0ed-a87c-432c-87b3-63b7663d1939" />
 
 
+### ER Diagram CareerHub
+<img width="823" height="669" alt="image" src="https://github.com/user-attachments/assets/ac3392b7-8e2f-4195-a4c4-85eee559e252" />
+
 
 
 ## Installation / Setup
