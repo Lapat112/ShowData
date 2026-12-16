@@ -26,4 +26,5 @@ ShowData is responsible for handling GET requests and retrieving data from the d
 
 ### Next Version
 
-<img width="1343" height="781" alt="image" src="https://github.com/user-attachments/assets/dd3e5042-2f81-456e-9d27-144aaf8c8fef" />
+<img width="1336" height="778" alt="image" src="https://github.com/user-attachments/assets/054c39ca-557d-423e-a7e5-201238be63f5" />
+
