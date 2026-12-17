@@ -33,6 +33,27 @@ Client → Load Balancer → API Gateway → ShowData → Database
 ### ER Diagram CareerHub
 <img width="823" height="669" alt="image" src="https://github.com/user-attachments/assets/ac3392b7-8e2f-4195-a4c4-85eee559e252" />
 
+# Link Git
+
+### CareerHub
+[CareerHub](https://github.com/Lapat112/CareerHub)
+
+### WarehouseManager
+[WarehouseManager](https://github.com/Lapat112/WarehouseManager)
+
+### Load-balancer
+[Load-balancer](https://github.com/Lapat112/Load-balancer)
+
+### API-Gateway
+[API-Gateway](https://github.com/Lapat112/API-Gateway)
+
+### Upload
+[Upload](https://github.com/Lapat112/Upload)
+
+### History
+[History](https://github.com/Lapat112/History)
+
+
 
 
 ## Installation / Setup
@@ -49,4 +70,3 @@ pip install uvicorn mysql-connector-python python-dotenv fastapi "psycopg[binary
 Run Service
 
 py RountingShowData.py
-
